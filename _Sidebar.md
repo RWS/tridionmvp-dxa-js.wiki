@@ -1,4 +1,6 @@
 - [[Home]]
 - [[Design]]
 - [[Setup]]
+  - [[Prerequisites]]
+  - [[Progress]]
 - [[Conclusions]]
