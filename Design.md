@@ -7,7 +7,13 @@ We decided upon the following:
 - a DXA instance with a publicly accessible Model Service (no OAuth security since it is just a prove of concept)
 - a DXA-JS website not using any frameworks, to keep it as simple as possible
 
-# route handling
+# research
+
+https://alexatnet.com/model-view-controller-mvc-in-javascript/
+
+simple controller: https://www.codeproject.com/Articles/869488/JavaScript-MVC-Style-Framework-in-Less-Than-Lines
+
+## route handling
 
     DXAJS.RouteHandler  = function(event){
         event.preventDefault();
