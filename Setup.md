@@ -1,4 +1,4 @@
-To get started we needed a DXA 2.0 DXA 2.0 instance with a Model Service, for this we used the latest stable development build of DXA 2.0 (https://github.com/sdl/dxa-web-application-java/releases/tag/DXA_2.0_Sprint_4.6) which contains a new Model API that can convert JSON between R2 and DD4T formats, so we have both available. 
+To get started we needed a DXA 2.0 instance with a Model Service, for this we used the latest stable development build of DXA 2.0 (https://github.com/sdl/dxa-web-application-java/releases/tag/DXA_2.0_Sprint_4.6) which contains a new Model Service API (as part of the DD4T backwards compatibility) that can convert JSON between R2 and DD4T formats, so we have both available (just in case). 
 
 See the [[Prerequisites]] for details and download locations of what we used.
 
