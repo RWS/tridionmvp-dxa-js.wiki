@@ -7,6 +7,8 @@ We decided upon the following:
 - a DXA instance with a publicly accessible Model Service (no OAuth security since it is just a prove of concept)
 - a DXA-JS website not using any frameworks, to keep it as simple as possible
 
+# route handling
+
     DXAJS.RouteHandler  = function(event){
         event.preventDefault();
         var targetLink = event.target || event.srcElement;
