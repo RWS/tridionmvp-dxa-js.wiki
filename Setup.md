@@ -4,4 +4,4 @@ You can find the full build here https://s3-eu-west-1.amazonaws.com/com-sdlprodu
 
 It took us roughly 40 minutes to download the build (over a crappy tethered internet connection), unpack it, run the CM installer, setup the Model Service, and publish all required content (we already had access to a fully working Web 8.5 instance on Amazon). 
 
-Parallel of this we got started with building a basic website which would get its content from that Model Service. All source code will be pushed to this repository (following Git Flow in the develop branch).
+Parallel of this we got started with building a basic website which would get its content from that Model Service. All source code will be pushed to this repository (following Git Flow in the develop branch). The first results can be found in the client folder https://github.com/sdl/tridionmvp-dxa-js/tree/develop/client
